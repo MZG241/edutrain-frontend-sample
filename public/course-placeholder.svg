@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#eeeae0"/>
+  <circle cx="950" cy="170" r="290" fill="#e2ddd0"/>
+  <path d="M0 620 280 390l190 165 205-270 525 405v110H0z" fill="#214c3e"/>
+  <path d="m0 690 320-225 215 160 185-220 480 340v55H0z" fill="#df704b"/>
+  <g fill="#f8f7f3">
+    <path d="M512 260h176v24H512zm0 48h176v16H512zm0 40h120v16H512z"/>
+    <path d="m500 230 100-62 100 62v132H500zm20 0v112h160V230l-80-49z"/>
+  </g>
+  <text x="600" y="730" fill="#f8f7f3" font-family="Arial,sans-serif" font-size="32" font-weight="700" text-anchor="middle">EDUTRAIN</text>
+</svg>
